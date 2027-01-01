@@ -26,14 +26,14 @@
 <p>The App is designed to be played <strong>without creating an account</strong> and <strong>without providing your name, email address, or phone number</strong>. We do not knowingly collect personal contact information.</p>
 <p><strong>Information stored on your device</strong></p>
 <ul>
-  <li>A randomly generated, anonymous <strong>guest ID</strong> (a UUID) used to save your progress.</li>
-  <li>Your gameplay data: coins, level progress, stars, streaks, missions, achievements, and settings (sound, music, notifications).</li>
+  <li>A random <strong>player ID</strong>, made on your device.</li>
+  <li>Your gameplay data: coins, level progress, stars, streaks, missions, achievements, and settings (sound, music, notifications). This is not sent to us.</li>
 </ul>
-<p><strong>Information stored on our game servers (Supabase)</strong></p>
+<p><strong>Information stored on our game server (Supabase)</strong></p>
 <ul>
-  <li>The same anonymous guest ID and gameplay statistics above may be synced to our backend so your progress is backed up. This data is <strong>not</strong> linked to your real identity.</li>
-  <li>No email, password, real name, or payment card data is stored on our servers.</li>
-  <li><strong>Leaderboard:</strong> when the App is online, your score is posted to a shared leaderboard that other players can see. It shows a made-up nickname the App gives you (for example "Gentle Fox 59"), your score, your level and the country set in your phone's region settings. It never shows your name, email or location.</li>
+  <li><strong>Leaderboard:</strong> when the App is online, your score is posted to a shared leaderboard that other players can see. It shows a made-up nickname the App gives you (for example "Gentle Fox 59"), an animal picture, your score, level, games played, correct answers, best streak and the country set in your phone's region settings. It never shows your name, email or location. A name you type on the Profile screen stays on your device.</li>
+  <li>The server keeps these with your random player ID. The ID is used only to run the leaderboard, and other players cannot see it.</li>
+  <li><strong>Anonymous totals:</strong> we count, for example, how many new players came back the next day, finished level 1 or watched an ad. A count holds only the day those players first opened the App, its version, and Android or iPhone. It carries no player ID. Phones that seem to be in Europe are not counted.</li>
 </ul>
 <p><strong>Read aloud and sounds</strong></p>
 <ul>
@@ -46,13 +46,12 @@
 </ul>
 <h2 id="how-we-use-information">How We Use Information</h2>
 <ul>
-  <li>To save, restore, and back up your game progress.</li>
-  <li>To operate core features (levels, daily quiz, marathon, missions, leaderboard).</li>
+  <li>To run the game and its leaderboard.</li>
   <li>To display advertisements and offer optional in-app purchases.</li>
-  <li>To diagnose problems and improve the App.</li>
+  <li>To see from anonymous totals where the game can be better.</li>
 </ul>
 <h2 id="advertising">Advertising</h2>
-<p>The App shows ads through <strong>Unity Ads</strong>, including optional rewarded ads. Children play this game, so every player gets the same child-safe setup: ads are picked to suit the game, not based on who you are or what you do in other apps; the App never asks to track you; and on Android it has no permission to read the advertising ID. Unity still receives the technical details it needs to deliver and count ads, such as your device type and IP address. You can learn more at <strong>https://unity.com/legal/privacy-policy</strong>.</p>
+<p>The App shows ads through <strong>Unity Ads</strong>, including optional rewarded ads. Children play this game, so every player gets the same child-safe setup: ads are picked to suit the game, not based on who you are or what you do in other apps; the App never asks to track you; and on Android it has no permission to read the advertising ID. Unity still receives the technical details it needs to deliver and count ads, such as your device type and IP address. You can learn more at <strong><a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a></strong>.</p>
 <p>Purchasing <strong>"Remove Ads"</strong> stops the standard between-level ads.</p>
 <h2 id="in-app-purchases">In-App Purchases</h2>
 <p>The App offers optional purchases (coin packs, Remove Ads, boosters). All payments are handled by the Apple App Store or Google Play. We do not see or store your payment information.</p>
@@ -62,18 +61,20 @@
   <li><strong>Unity Ads</strong> (ads)</li>
   <li><strong>Google Play</strong> (purchases on Android)</li>
   <li><strong>Apple App Store</strong> (purchases on iOS)</li>
-  <li><strong>Supabase</strong> (game backend / progress backup)</li>
+  <li><strong>Supabase</strong> (our server: leaderboard and anonymous totals)</li>
 </ul>
 <h2 id="data-retention-deletion">Data Retention &amp; Deletion</h2>
-<p>Your gameplay data is kept while the App is installed. <strong>Settings → Reset Game</strong> inside the App erases the progress stored on your phone, and so does uninstalling. Your leaderboard entry stays on our server: to have it deleted, email <a href="mailto:support@chandstudios.com">support@chandstudios.com</a> with your player name. Data already sent to Unity has to be requested from Unity.</p>
+<p>Leaderboard entries are deleted 12 months after your last score on them. Anonymous totals are kept, because they are not about any one player.</p>
+<p><strong>Settings → Reset Game</strong> erases your progress from your device and your entries from the leaderboard, and gives you a new player ID. Without a connection, the leaderboard part happens the next time you open the App online. Uninstalling erases only what is on your device, so reset first. Neither removes information already sent to Unity; for that, contact Unity or us. For help, email <strong><a href="mailto:support@chandstudios.com">support@chandstudios.com</a></strong> with your player name.</p>
 <h2 id="children-s-privacy">Children's Privacy</h2>
-<p>The App is made for families and is suitable for children. It has no accounts and asks for no name, email address, photos or location, and its ads are not based on the player. We do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has given us personal information, contact us at <strong><a href="mailto:support@chandstudios.com">support@chandstudios.com</a></strong> and we will delete it.</p>
+<p>The App is made for families and is suitable for children. It has no accounts and asks for no name, email address, photos or location, and its ads are not based on the player. The only things our server keeps about a player are the random ID and the leaderboard details above. A parent or guardian can ask what we hold, or have it deleted, by writing to <strong><a href="mailto:support@chandstudios.com">support@chandstudios.com</a></strong> with the player name.</p>
 <h2 id="earlier-versions">Earlier Versions</h2>
 <p>Versions before 2.0.0 work differently, and these points apply to them:</p>
 <ul>
   <li>They show ads through <strong>Google AdMob</strong> or <strong>Unity Ads</strong>, depending on the version. These services may use your device's advertising identifier to choose and measure ads. On iPhone and iPad, the App asks for your permission first.</li>
   <li>Some of them include <strong>Meta's App Events</strong> tool, which measures our advertising. It may receive your device's advertising identifier and events such as opening the App or finishing a level.</li>
-  <li>If you typed your own player name, the leaderboard shows that name to other players.</li>
+  <li>A player name you typed yourself is sent to our server, but other players do not see it. The leaderboard shows "Quiz Master" instead.</li>
+  <li><strong>Reset Game</strong> erases only the progress on your device. To have your leaderboard entry deleted, email <strong><a href="mailto:support@chandstudios.com">support@chandstudios.com</a></strong> with the name, score and level it shows.</li>
   <li>They are not directed to children under 13.</li>
 </ul>
 <p>Updating to version 2.0.0 or later removes Google AdMob and Meta's tool from the App.</p>

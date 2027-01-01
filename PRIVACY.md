@@ -20,19 +20,22 @@ providing your name, email address, or phone number**. We do not knowingly colle
 personal contact information.
 
 **Information stored on your device**
-- A randomly generated, anonymous **guest ID** (a UUID) used to save your progress.
+- A random **player ID**, made on your device.
 - Your gameplay data: coins, level progress, stars, streaks, missions, achievements,
-  and settings (sound, music, notifications).
+  and settings (sound, music, notifications). This is not sent to us.
 
-**Information stored on our game servers (Supabase)**
-- The same anonymous guest ID and gameplay statistics above may be synced to our
-  backend so your progress is backed up. This data is **not** linked to your real
-  identity.
-- No email, password, real name, or payment card data is stored on our servers.
+**Information stored on our game server (Supabase)**
 - **Leaderboard:** when the App is online, your score is posted to a shared leaderboard
   that other players can see. It shows a made-up nickname the App gives you (for example
-  "Gentle Fox 59"), your score, your level and the country set in your phone's region
-  settings. It never shows your name, email or location.
+  "Gentle Fox 59"), an animal picture, your score, level, games played, correct answers,
+  best streak and the country set in your phone's region settings. It never shows your
+  name, email or location. A name you type on the Profile screen stays on your device.
+- The server keeps these with your random player ID. The ID is used only to run the
+  leaderboard, and other players cannot see it.
+- **Anonymous totals:** we count, for example, how many new players came back the next
+  day, finished level 1 or watched an ad. A count holds only the day those players first
+  opened the App, its version, and Android or iPhone. It carries no player ID. Phones that
+  seem to be in Europe are not counted.
 
 **Read aloud and sounds**
 
@@ -47,10 +50,9 @@ personal contact information.
   entirely by Apple or Google. We never receive or store your payment details.
 
 ## How We Use Information
-- To save, restore, and back up your game progress.
-- To operate core features (levels, daily quiz, marathon, missions, leaderboard).
+- To run the game and its leaderboard.
 - To display advertisements and offer optional in-app purchases.
-- To diagnose problems and improve the App.
+- To see from anonymous totals where the game can be better.
 
 ## Advertising
 The App shows ads through **Unity Ads**, including optional rewarded ads. Children play this game, so every player gets the same child-safe setup: ads are picked to suit the game, not based on who you are or what you do in other apps; the App never asks to track you; and on Android it has no permission to read the advertising ID. Unity still receives the technical details it needs to deliver and count ads, such as your device type and IP address. You can learn more at **https://unity.com/legal/privacy-policy**.
@@ -68,19 +70,27 @@ providers required to run the App:
 - **Unity Ads** (ads)
 - **Google Play** (purchases on Android)
 - **Apple App Store** (purchases on iOS)
-- **Supabase** (game backend / progress backup)
+- **Supabase** (our server: leaderboard and anonymous totals)
 
 ## Data Retention & Deletion
-Your gameplay data is kept while the App is installed. **Settings → Reset Game** inside the App erases the progress stored on your phone, and so does uninstalling. Your leaderboard entry stays on our server: to have it deleted, email **support@chandstudios.com** with your player name. Data already sent to Unity has to be requested from Unity.
+Leaderboard entries are deleted 12 months after your last score on them. Anonymous totals
+are kept, because they are not about any one player.
+
+**Settings → Reset Game** erases your progress from your device and your entries from the
+leaderboard, and gives you a new player ID. Without a connection, the leaderboard part
+happens the next time you open the App online. Uninstalling erases only what is on your
+device, so reset first. Neither removes information already sent to Unity; for that,
+contact Unity or us. For help, email **support@chandstudios.com** with your player name.
 
 ## Children's Privacy
-The App is made for families and is suitable for children. It has no accounts and asks for no name, email address, photos or location, and its ads are not based on the player. We do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has given us personal information, contact us at **support@chandstudios.com** and we will delete it.
+The App is made for families and is suitable for children. It has no accounts and asks for no name, email address, photos or location, and its ads are not based on the player. The only things our server keeps about a player are the random ID and the leaderboard details above. A parent or guardian can ask what we hold, or have it deleted, by writing to **support@chandstudios.com** with the player name.
 
 ## Earlier Versions
 Versions before 2.0.0 work differently, and these points apply to them:
 - They show ads through **Google AdMob** or **Unity Ads**, depending on the version. These services may use your device's advertising identifier to choose and measure ads. On iPhone and iPad, the App asks for your permission first.
 - Some of them include **Meta's App Events** tool, which measures our advertising. It may receive your device's advertising identifier and events such as opening the App or finishing a level.
-- If you typed your own player name, the leaderboard shows that name to other players.
+- A player name you typed yourself is sent to our server, but other players do not see it. The leaderboard shows "Quiz Master" instead.
+- **Reset Game** erases only the progress on your device. To have your leaderboard entry deleted, email **support@chandstudios.com** with the name, score and level it shows.
 - They are not directed to children under 13.
 
 Updating to version 2.0.0 or later removes Google AdMob and Meta's tool from the App.
