@@ -71,11 +71,7 @@ providers required to run the App:
 - **Supabase** (game backend / progress backup)
 
 ## Data Retention & Deletion
-Your gameplay data is kept while the App is installed. You can erase all of it at any
-time using **Settings → Reset Game** inside the App, which clears your local and
-server-side game data. It does not remove information already sent to Unity;
-for that, contact Unity or us. Uninstalling the App also removes local data. To request
-deletion of any backed-up data, email **support@chandstudios.com**.
+Your gameplay data is kept while the App is installed. **Settings → Reset Game** inside the App erases the progress stored on your phone, and so does uninstalling. Your leaderboard entry stays on our server: to have it deleted, email **support@chandstudios.com** with your player name. Data already sent to Unity has to be requested from Unity.
 
 ## Children's Privacy
 The App is made for families and is suitable for children. It has no accounts and asks for no name, email address, photos or location, and its ads are not based on the player. We do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has given us personal information, contact us at **support@chandstudios.com** and we will delete it.
