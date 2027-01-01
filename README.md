@@ -80,6 +80,7 @@ The App is made for families and is suitable for children. It has no accounts an
 Versions before 2.0.0 work differently, and these points apply to them:
 - They show ads through **Google AdMob** or **Unity Ads**, depending on the version. These services may use your device's advertising identifier to choose and measure ads. On iPhone and iPad, the App asks for your permission first.
 - Some of them include **Meta's App Events** tool, which measures our advertising. It may receive your device's advertising identifier and events such as opening the App or finishing a level.
+- If you typed your own player name, the leaderboard shows that name to other players.
 - They are not directed to children under 13.
 
 Updating to version 2.0.0 or later removes Google AdMob and Meta's tool from the App.
