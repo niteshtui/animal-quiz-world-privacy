@@ -1,12 +1,15 @@
 # Privacy Policy — Animal Quiz World
 
-**Last updated: July 1, 2026**
+**Last updated: January 1, 2027**
 
 Animal Quiz World ("the App", "we", "us", or "our") is developed and published by
 **Chand Studios**. This Privacy Policy explains what information the App collects,
 how it is used, and the choices you have. By using the App you agree to this policy.
 
-If you have any questions, contact us at **dreambigappz@gmail.com**.
+This policy describes **version 2.0.0 and later**. If you still have an older version,
+please also read "Earlier Versions" below.
+
+If you have any questions, contact us at **support@chandstudios.com**.
 
 ---
 
@@ -26,10 +29,20 @@ personal contact information.
   backend so your progress is backed up. This data is **not** linked to your real
   identity.
 - No email, password, real name, or payment card data is stored on our servers.
+- **Leaderboard:** when the App is online, your score is posted to a shared leaderboard
+  that other players can see. It shows a made-up nickname the App gives you (for example
+  "Gentle Fox 59"), your score, your level and the country set in your phone's region
+  settings. It never shows your name, email or location.
+
+**Read aloud and sounds**
+
+- Questions can be read aloud with your phone's own built-in voice. This happens on your
+  device: the App does not record you, does not use the microphone and does not send what
+  is read to anyone. Animal sounds are recordings stored inside the App.
 
 **Information collected by third parties**
-- **Advertising (Google AdMob):** to show ads, Google may collect a device
-  advertising identifier and related technical data. See "Advertising" below.
+- **Advertising (Unity Ads):** to show ads, Unity receives technical data such as
+  your device type and IP address, but no advertising identifier. See "Advertising" below.
 - **In-App Purchases (Apple App Store / Google Play):** purchases are processed
   entirely by Apple or Google. We never receive or store your payment details.
 
@@ -40,14 +53,7 @@ personal contact information.
 - To diagnose problems and improve the App.
 
 ## Advertising
-The App uses **Google AdMob** to display ads and offer optional rewarded ads. AdMob
-may use a device advertising identifier to serve and measure ads. You can learn more
-and manage your choices at **https://policies.google.com/technologies/ads**.
-
-On iOS, we ask for your permission (App Tracking Transparency) before any tracking
-that uses the advertising identifier. On supported regions we present a consent
-choice for personalized vs. non-personalized ads. You can reset or limit ad
-personalization in your device settings at any time.
+The App shows ads through **Unity Ads**, including optional rewarded ads. Children play this game, so every player gets the same child-safe setup: ads are picked to suit the game, not based on who you are or what you do in other apps; the App never asks to track you; and on Android it has no permission to read the advertising ID. Unity still receives the technical details it needs to deliver and count ads, such as your device type and IP address. You can learn more at **https://unity.com/legal/privacy-policy**.
 
 Purchasing **"Remove Ads"** stops the standard between-level ads.
 
@@ -59,21 +65,28 @@ payment information.
 ## Data Sharing
 We do **not** sell your personal information. Data is shared only with the service
 providers required to run the App:
-- **Google AdMob / Google Play Services** (ads, purchases)
+- **Unity Ads** (ads)
+- **Google Play** (purchases on Android)
 - **Apple App Store** (purchases on iOS)
 - **Supabase** (game backend / progress backup)
 
 ## Data Retention & Deletion
 Your gameplay data is kept while the App is installed. You can erase all of it at any
 time using **Settings → Reset Game** inside the App, which clears your local and
-server-side game data. Uninstalling the App also removes local data. To request
-deletion of any backed-up data, email **dreambigappz@gmail.com**.
+server-side game data. It does not remove information already sent to Unity;
+for that, contact Unity or us. Uninstalling the App also removes local data. To request
+deletion of any backed-up data, email **support@chandstudios.com**.
 
 ## Children's Privacy
-The App is a family-friendly animal quiz. It is **not directed to children under 13**
-(or the equivalent minimum age in your country), and we do not knowingly collect
-personal information from children. If you believe a child has provided personal
-information, contact us at **dreambigappz@gmail.com** and we will delete it.
+The App is made for families and is suitable for children. It has no accounts and asks for no name, email address, photos or location, and its ads are not based on the player. We do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has given us personal information, contact us at **support@chandstudios.com** and we will delete it.
+
+## Earlier Versions
+Versions before 2.0.0 work differently, and these points apply to them:
+- They show ads through **Google AdMob** or **Unity Ads**, depending on the version. These services may use your device's advertising identifier to choose and measure ads. On iPhone and iPad, the App asks for your permission first.
+- Some of them include **Meta's App Events** tool, which measures our advertising. It may receive your device's advertising identifier and events such as opening the App or finishing a level.
+- They are not directed to children under 13.
+
+Updating to version 2.0.0 or later removes Google AdMob and Meta's tool from the App.
 
 ## Security
 We use reasonable technical measures to protect data. No method of transmission or
@@ -82,7 +95,7 @@ storage is 100% secure, but we work to safeguard your information.
 ## Your Rights
 Depending on your region (e.g., GDPR in the EU/UK, CCPA in California), you may have
 the right to access, correct, or delete your data, and to object to certain
-processing. To exercise these rights, contact **dreambigappz@gmail.com**.
+processing. To exercise these rights, contact **support@chandstudios.com**.
 
 ## Changes to This Policy
 We may update this Privacy Policy from time to time. Material changes will be
@@ -91,4 +104,4 @@ the App.
 
 ## Contact Us
 **Chand Studios**
-Email: **dreambigappz@gmail.com**
+Email: **support@chandstudios.com**
